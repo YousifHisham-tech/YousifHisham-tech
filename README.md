@@ -53,9 +53,9 @@ SQL Server • Oracle • Power BI
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&count_private=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YousifHisham-tech&show_icons=true&count_private=true"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YousifHisham-tech&layout=compact"/>
 
 </div>
 
