@@ -57,6 +57,11 @@ SQL Server • Oracle • Power BI
 
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YousifHisham-tech&layout=compact"/>
 
+<img
+  height="180em"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=YousifHisham-tech&layout=compact&langs_count=20&size_weight=0.5&count_weight=0.5"
+/>
+
 </div>
 
 ---
